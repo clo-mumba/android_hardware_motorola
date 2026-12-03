@@ -1,2 +1,3 @@
 hal_attribute(cameradesktop)
 hal_attribute(ifaa)
+hal_attribute(motopp)
